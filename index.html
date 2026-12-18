@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>아담앤이브 용산점·남구점 | 대구 왁싱·피부&amp;바디 토탈 케어</title>
-<meta name="description" content="대구 왁싱 아담앤이브 용산점·남구점. 프라이빗 1인룸에서 왁싱과 피부&amp;바디, 반영구를 한곳에서. 용산점은 LED 속눈썹 연장·속눈썹펌까지. 남자 왁서 지정은 원장님 직통 예약 010-8123-2783. 네이버 플레이스 예약 또는 전화 예약 053-521-9317 / 010-7385-6773.">
+<meta name="description" content="대구 왁싱 아담앤이브 용산점·남구점. 프라이빗 1인룸에서 왁싱과 피부&amp;바디, 반영구를 한곳에서. 용산점은 LED 속눈썹 연장·속눈썹펌까지, 에스테틱 전문가용 정품(제네틱 싱크로·에클라두·샹떼·아이소브·반디 등) 오프라인 구매·상담 010-5797-9631. 남자 왁서 지정은 원장님 직통 예약 010-8123-2783. 네이버 플레이스 예약 또는 전화 예약 053-521-9317 / 010-7385-6773.">
 <meta name="theme-color" content="#5e1b2a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="아담앤이브">
@@ -114,6 +114,20 @@
         },
         "result": { "@type": "Reservation", "name": "대구브라질리언왁싱샵 남자왁서 지정 예약" }
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-products",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "제네틱 싱크로·에클라두 같은 에스테틱 전문가용 정품도 구매할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "본사 정책상 온라인 스토어 판매가 제한된 제네틱 싱크로(Gernetic Synchro), 에클라두(Eclado), 샹떼, 아이소브, 반디 등 에스테틱 전문가용 정품과 피부·스킨케어·바디용품·네일 제품 등 국내에 유통하는 모든 에스테틱·전문가용 제품을 아담앤이브 용산점 오프라인 샵에서 직접 구매하실 수 있습니다. 원장님이 실제 피부 관리에 사용하는 정품 라인을 1:1 피부 타입 상담 후 오프라인 샵 전용 혜택가로 안내해 드리며, 제품별 가격과 구성은 샵 방문·전화(010-5797-9631)·채팅 상담 시 안내해 드립니다. 제품 상담·구매 시 피부+복부 토탈 케어 1회 체험가 80,000원 관리도 함께 안내해 드립니다."
+          }
+        }
+      ]
     }
   ]
 }
@@ -463,6 +477,46 @@
   .care-foot{margin-top:22px;display:grid;gap:8px;font-size:12.5px;color:rgba(249,240,225,.62);line-height:1.7}
   .care-foot strong{color:rgba(249,240,225,.85);font-weight:600}
 
+  /* ---------- professional products ---------- */
+  .products{background:var(--cream-2);border-block:1px solid var(--line)}
+  .products-grid{display:grid;gap:18px}
+  @media (min-width:880px){ .products-grid{grid-template-columns:1.05fr .95fr;gap:24px;align-items:stretch} }
+  .product-lines{display:grid;gap:12px;align-content:start}
+  .product-line{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(18px,2.4vw,24px);display:flex;flex-direction:column;gap:8px;
+  }
+  .product-line .en{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .product-line h3{font-size:clamp(18px,2.2vw,21px)}
+  .product-line p{font-size:14px;line-height:1.7;color:var(--muted)}
+  .product-range{background:rgba(194,160,90,.13);border-left:2px solid var(--gold);padding:13px 15px;border-radius:0 3px 3px 0;color:var(--wine);font-size:13.5px;line-height:1.65;word-break:keep-all;overflow-wrap:break-word}
+  .product-range .range-title{font-weight:700;color:var(--ink);font-size:12.5px;letter-spacing:.04em;margin-bottom:3px}
+  .product-range b{font-weight:700}
+  @media (prefers-color-scheme: dark){ .product-range{color:var(--gold-soft);background:rgba(194,160,90,.1)} }
+  .product-buy{
+    background:linear-gradient(150deg,var(--wine) 0%,var(--wine-deep) 68%,#2d0a13 100%);
+    color:rgba(249,240,225,.86);border-radius:var(--radius);
+    padding:clamp(20px,2.8vw,30px);display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;
+  }
+  .product-buy::after{content:"";position:absolute;width:320px;height:320px;right:-120px;top:-110px;border-radius:50%;background:radial-gradient(circle,rgba(194,160,90,.2),rgba(194,160,90,0) 68%);pointer-events:none}
+  .product-buy > *{position:relative}
+  .product-only{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.14em;color:#3a0f19;background:var(--gold-soft);border-radius:999px;padding:5px 11px}
+  .product-buy h3{color:#fdf6ea;font-size:clamp(19px,2.3vw,23px);line-height:1.4}
+  .product-buy p{font-size:13.5px;line-height:1.75;color:rgba(249,240,225,.8)}
+  .product-buy p b{color:#fdf6ea;font-weight:700}
+  .product-steps{display:grid;gap:8px;font-size:13px;line-height:1.6;color:rgba(249,240,225,.82)}
+  .product-steps li{display:flex;gap:10px;align-items:flex-start}
+  .product-steps .n{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(231,213,172,.55);color:var(--gold-soft);font-family:var(--font-display);font-size:11px;line-height:1;margin-top:2px}
+  .product-link{font-size:13px;line-height:1.7;color:rgba(249,240,225,.8)}
+  .product-link a{color:var(--gold-soft);font-weight:700;border-bottom:1px solid rgba(231,213,172,.55);font-variant-numeric:tabular-nums}
+  .product-link a:hover{color:#fffdf8;border-color:#fffdf8}
+  .product-perk{padding:11px 14px;border-left:2px solid var(--gold);background:rgba(231,213,172,.08);font-size:13px !important;line-height:1.65 !important;color:rgba(249,240,225,.9) !important}
+  .product-actions{display:flex;flex-wrap:wrap;gap:8px}
+  .product-actions .btn{flex:1 1 150px;min-height:48px;font-size:14px}
+  @media (max-width:520px){ .product-actions .btn{flex:1 1 100%} }
+  .product-small{font-size:11.5px !important;line-height:1.65 !important;color:rgba(249,240,225,.62) !important}
+  .product-small b{color:rgba(249,240,225,.9) !important}
+
   /* ---------- reasons ---------- */
   .reasons{background:var(--cream)}
   .reason-grid{display:grid;gap:16px}
@@ -600,6 +654,7 @@
       <a href="#branches">지점 선택</a>
       <a href="#reserve">예약 안내</a>
       <a href="#care">대표 관리</a>
+      <a href="#products">정품 구매</a>
       <a href="#space">공간</a>
       <a href="#visit">오시는 길</a>
     </nav>
@@ -616,8 +671,9 @@
         <li><a href="#branches">지점 선택<span>01</span></a></li>
         <li><a href="#reserve">예약 안내<span>02</span></a></li>
         <li><a href="#care">대표 관리<span>03</span></a></li>
-        <li><a href="#space">공간<span>04</span></a></li>
-        <li><a href="#visit">오시는 길<span>05</span></a></li>
+        <li><a href="#products">정품 구매<span>04</span></a></li>
+        <li><a href="#space">공간<span>05</span></a></li>
+        <li><a href="#visit">오시는 길<span>06</span></a></li>
       </ul>
     </div>
   </div>
@@ -732,6 +788,7 @@
             <li>LED 속눈썹 연장</li>
             <li>속눈썹펌 · 펌 포인트</li>
             <li>반영구</li>
+            <li>전문가용 정품 구매</li>
           </ul>
           <dl class="branch-facts">
             <div>
@@ -754,6 +811,10 @@
           <div class="note">
             <span aria-hidden="true">✳</span>
             <span><b>남자 왁싱 · 남자 왁서 지정</b> — 남자 왁서를 지정해 받으시려면 <b>대구브라질리언왁싱샵(남자왁서지정)</b>으로 예약해 주세요. 남자 왁서가 직접 관리하는 원장님 직통 예약창입니다.<br>대구 달서구 용산서로 22 용산청구타운 상가 2층 201호 · 직통 <a href="tel:+821081232783">010-8123-2783</a></span>
+          </div>
+          <div class="note">
+            <span aria-hidden="true">✳</span>
+            <span><b>에스테틱 전문가용 정품 구매 (용산점 전용)</b> — 제네틱 싱크로·에클라두·샹떼·아이소브·반디 등 국내에 유통하는 모든 에스테틱·전문가용 제품을 1:1 피부 타입 상담 후 구매하실 수 있습니다. <a href="tel:+821057979631">010-5797-9631</a> · <a href="#products">자세히 보기</a></span>
           </div>
           <p class="branch-coupon">혜택 쿠폰은 네이버 예약 화면에서 <b>먼저 다운로드</b>해 주세요.</p>
           <div class="branch-actions">
@@ -911,6 +972,61 @@
     </div>
   </section>
 
+  <!-- PROFESSIONAL PRODUCTS (용산점 전용) -->
+  <section class="section products" id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Professional Line · Yongsan</p>
+        <h2 id="productsTitle">에스테틱 전문가용 정품<br><span class="display-accent">오프라인 구매</span></h2>
+        <p><b>제네틱 싱크로(Gernetic Synchro)</b>, <b>에클라두(Eclado)</b>, <b>샹떼</b>, <b>아이소브</b>, <b>반디</b> 등 본사 정책상 온라인 스토어 판매가 제한된 에스테틱 전문가용 정품을 <span class="display-accent">아담앤이브 용산점</span> 오프라인 샵에서 직접 구매하실 수 있습니다.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-lines">
+          <article class="product-line">
+            <p class="en">Gernetic Synchro</p>
+            <h3>제네틱 싱크로</h3>
+            <p>본사 정책상 온라인 스토어에서는 판매하지 않는 에스테틱 전문가용 정품 라인입니다. 원장님이 실제 피부 관리에 사용하는 제품을 그대로 안내해 드립니다.</p>
+          </article>
+          <article class="product-line">
+            <p class="en">Eclado</p>
+            <h3>에클라두</h3>
+            <p>본사 정책상 온라인 스토어 판매가 제한된 에스테틱 전문가용 정품 라인입니다. 피부 타입과 고민에 맞는 제품을 1:1 상담으로 골라 드립니다.</p>
+          </article>
+          <article class="product-line">
+            <p class="en">Hand · Nail · Daily Care</p>
+            <h3>샹떼 · 아이소브 · 반디</h3>
+            <p>핸드크림·네일 영양제 등 데일리 케어 제품부터 전문가용 스킨케어까지, 피부 타입과 고민에 맞춰 안내해 드립니다.</p>
+          </article>
+          <div class="product-range">
+            <p class="range-title">취급 범위</p>
+            <p><b>피부·스킨케어·바디용품·네일 제품 등</b><br>국내에 유통하는 모든 에스테틱·전문가용 제품을 오프라인 샵에서 구매하실 수 있습니다.</p>
+          </div>
+          <div class="note">
+            <span aria-hidden="true">✳</span>
+            <span><b>용산점 전용</b> — 에스테틱 전문가용 정품 구매·상담은 <b>아담앤이브 용산점</b>(대구 달서구 용산서로 22, 용산청구타운상가)에서만 안내합니다.</span>
+          </div>
+        </div>
+        <div class="product-buy">
+          <span class="product-only">용산점 전용</span>
+          <h3>1:1 피부 타입 상담 후<br>오프라인 샵 전용 혜택가로 안내</h3>
+          <p>원장님이 실제 피부 관리에 사용하는 정품 라인을 고객님의 피부 타입에 맞춰 1:1로 상담해 드리고, <b>오프라인 샵 전용 혜택가</b>로 안내해 드립니다.</p>
+          <ol class="product-steps">
+            <li><span class="n" aria-hidden="true">1</span><span>샵 방문 또는 전화·채팅으로 제품 상담을 신청합니다.</span></li>
+            <li><span class="n" aria-hidden="true">2</span><span>피부 타입과 고민을 확인하고 맞는 정품 라인을 고릅니다.</span></li>
+            <li><span class="n" aria-hidden="true">3</span><span>용산점 오프라인 샵 전용 혜택가와 구성을 안내받고 구매합니다.</span></li>
+          </ol>
+          <p class="product-perk">제품 상담·구매 시 <b>피부+복부 토탈 케어 1회 체험가 80,000원</b> 관리도 함께 안내해 드립니다.</p>
+          <p class="product-link">정품 구매·상담 전화 <a href="tel:+821057979631">010-5797-9631</a><br>대구 달서구 용산서로 22, 용산청구타운상가 (용산점)</p>
+          <div class="product-actions">
+            <a class="btn btn-gold" href="tel:+821057979631">정품 구매·상담 전화</a>
+            <a class="btn btn-outline-light" href="https://m.booking.naver.com/booking/13/bizes/522941" target="_blank" rel="noopener">용산점 네이버 예약·문의</a>
+          </div>
+          <p class="product-small">제품별 가격과 구성은 샵 방문·전화/채팅 상담 시 안내해 드립니다. 온라인 스토어에서는 판매하지 않습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- REASONS -->
   <section class="section reasons" aria-labelledby="reasonsTitle">
     <div class="wrap">
@@ -1008,6 +1124,10 @@
           <summary><span class="q">Q</span><span class="txt">반영구 가격은 얼마인가요?</span><span class="plus" aria-hidden="true"></span></summary>
           <div class="a">반영구는 부위와 디자인에 따라 금액이 달라져, 전화 상담으로 안내드립니다. 원하시는 부위를 말씀해 주시면 상담 후 예약을 잡아 드립니다.</div>
         </details>
+        <details>
+          <summary><span class="q">Q</span><span class="txt">제네틱 싱크로·에클라두 같은 에스테틱 전문가용 정품도 구매할 수 있나요?</span><span class="plus" aria-hidden="true"></span></summary>
+          <div class="a">네. 본사 정책상 온라인 스토어 판매가 제한된 <b>제네틱 싱크로(Gernetic Synchro)</b>, <b>에클라두(Eclado)</b>, <b>샹떼</b>, <b>아이소브</b>, <b>반디</b> 등 전문가용 정품과 함께, <b>피부·스킨케어·바디용품·네일 제품 등 국내에 유통하는 모든 에스테틱·전문가용 제품</b>을 <b>아담앤이브 용산점</b> 오프라인 샵에서 직접 구매하실 수 있습니다. 원장님이 실제 피부 관리에 사용하는 정품 라인을 1:1 피부 타입 상담 후 <b>오프라인 샵 전용 혜택가</b>로 안내해 드리며, 제품별 가격과 구성은 샵 방문·전화(<a href="tel:+821057979631">010-5797-9631</a>)·채팅 상담 시 확인하실 수 있습니다. 제품 상담·구매 시 <b>피부+복부 토탈 케어 1회 체험가 80,000원</b> 관리도 함께 안내해 드립니다.</div>
+        </details>
       </div>
     </div>
   </section>
@@ -1027,6 +1147,7 @@
           <p class="visit-line"><span class="k">영업시간</span><span>월~금 09:00~21:00<br>토·일 10:00~17:00</span></p>
           <p class="visit-line"><span class="k">전화</span><span><a href="tel:+82535219317">053-521-9317</a><br><a href="tel:+821021149631">010-2114-9631</a> (피부·바디)<br><a href="tel:+821057979631">010-5797-9631</a> (왁싱·속눈썹)</span></p>
           <p class="visit-line"><span class="k">남자왁싱</span><span>남자 왁서 지정 직통 <a href="tel:+821081232783">010-8123-2783</a><br>같은 건물 2층 201호</span></p>
+          <p class="visit-line"><span class="k">정품 구매</span><span>에스테틱·전문가용 제품 오프라인 구매·상담 <a href="tel:+821057979631">010-5797-9631</a><br>용산점 전용</span></p>
           <div class="visit-actions">
             <a class="btn btn-primary" href="https://m.booking.naver.com/booking/13/bizes/522941" target="_blank" rel="noopener">네이버 예약</a>
             <a class="btn btn-ghost" href="https://naver.me/5l2rahWI" target="_blank" rel="noopener">남자왁서 직통 예약</a>
